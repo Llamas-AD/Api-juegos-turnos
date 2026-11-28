@@ -55,9 +55,6 @@ Todas las rutas (excepto `register`, `login` y `health`) requieren `Authorizatio
 | mago | 90 | 18 | 5 | 8 |
 | arquero | 100 | 15 | 7 | 12 |
 
-## Colección de Postman
-Importa `postman/API-Videojuego-Turnos.postman_collection.json` en Postman y ejecútala con **Run collection** (API corriendo en `http://localhost:3000`). Guarda tokens e ids automáticamente, elige solo el token del jugador con el turno y trae 54 comprobaciones (casos válidos y de error).
-
 ## Prueba rápida (curl)
 ```bash
 curl -X POST localhost:3000/api/register -H "Content-Type: application/json" \
