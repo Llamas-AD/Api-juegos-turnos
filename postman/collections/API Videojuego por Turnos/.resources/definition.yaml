@@ -18,7 +18,7 @@ variables:
   otherToken: ""
   winnerId: ""
 auth:
-  - id: b9265803-b01c-4c92-bfcc-e37994bbf215
+  - id: 4da06661-2c61-4cda-8f81-96c8d85b2759
     type: bearer
     name: bearer auth
     credentials:

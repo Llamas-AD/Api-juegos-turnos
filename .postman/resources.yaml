@@ -6,7 +6,7 @@ workspace:
 
 cloudResources:
   collections:
-    ../postman/collections/API Videojuego por Turnos: 974a2cf0-8c1a-4fb8-9481-56e56ca8e9f8
+    ../postman/collections/API Videojuego por Turnos: c7f76d8d-0127-4051-b6a8-866c9a90c2a0
 
 # All resources in the `postman/` folder are automatically registered in Local View.
 # Point to additional files outside the `postman/` folder to register them individually. Example:
