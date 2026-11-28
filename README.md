@@ -55,11 +55,15 @@ Todas las rutas (excepto `register`, `login` y `health`) requieren `Authorizatio
 | mago | 90 | 18 | 5 | 8 |
 | arquero | 100 | 15 | 7 | 12 |
 
-## Prueba rápida (curl)
-```bash
-curl -X POST localhost:3000/api/register -H "Content-Type: application/json" \
-  -d '{"username":"ana","email":"ana@x.com","password":"123456"}'
-# guarda el token y úsalo:
-curl -X POST localhost:3000/api/characters -H "Content-Type: application/json" \
-  -H "Authorization: Bearer TOKEN" -d '{"name":"Thor","characterClass":"guerrero"}'
+## Prueba rápida (PowerShell)
+```powershell
+$r = Invoke-RestMethod -Method Post -Uri http://localhost:3000/api/register `
+  -ContentType "application/json" `
+  -Body '{"username":"ana","email":"ana@x.com","password":"123456"}'
+$token = $r.token
+
+Invoke-RestMethod -Method Post -Uri http://localhost:3000/api/characters `
+  -Headers @{ Authorization = "Bearer $token" } `
+  -ContentType "application/json" `
+  -Body '{"name":"Thor","characterClass":"guerrero"}'
 ```
